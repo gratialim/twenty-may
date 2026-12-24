@@ -20,13 +20,6 @@ saya nyoba trik ini (apakah triknya good job, smart, and clever pak??) jadinya y
 I just want to say (atau bahkan mengisyarakatkan bapak) kalo sebenernya banyak temen-temen sekelas saya benci sama bapak.
 Tapi saya mau bilang, untuk terus menjadi diri sendiri tanpa melihat siapa yang membenci anda. 
 Teruslah melakukan yang terbaik ya pak! Sindiran mereka tidak akan pernah membuat perspektif saya terhadap bapak berubah. 
-Kalo saya sudah bilang bapak itu orang yang keren, empatis, penyayang, kalem, dan yang paling berdampak di kehidupan saya, ya pernyataan itu tidak akan berubah.
-Sejak pertama kali masuk SMA, cuman bapak doang yang tidak pernah menghakimi saya,
-bahkan bapak mau sabar mengajari saya dan mengingat detail terkecil tentang saya.
-Jujur, tidak ada orang yang pernah melakukan itu selain bapak, 
-saya benar-benar apresiasi kerja keras bapak dalam menghadapi tantangan belajar-mengajar di sekolah ini.
-Tapi yang bapak harus peduli dan ingat adalah, itutuh diluar kendali bapak.
-Kendali bapak hanyalah mengajar mereka dengan adil dan jujur apa adanya.
 Saya kasih big respect buat bapak karena perjuangan bapak dalam mengajari anak-anak/murid-murid, 
 termasuk saya (apalagi saya yang ABK gitu kan ya) itu tuh sudah terbayar dengan baik. 
 Kalo bapak bisa lihat file ini, tolong dibaca ya wkwkwkwk..*/
